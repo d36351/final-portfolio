@@ -1,213 +1,282 @@
+
 <!DOCTYPE html>
-<html lang="zh-TW">
+<html lang="zh-Hant">
+
 <head>
-    <meta charset="UTF-8">
-    <title>張育綸 的個人部落格</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta name="description" content="Academic Webpage">
+    <meta name="author" content="Your Name">
+
+    <title>Academic Webpage</title>
+
+    <!-- Icon -->
+    <link rel="icon" type="image/x-icon"
+        href="static/assets/favicon.ico">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css"
+        rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,600;1,600&display=swap"
+        rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,300;0,500;0,600;0,700;1,300;1,500;1,600;1,700&display=swap"
+        rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,400;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link href="static/css/styles.css" rel="stylesheet">
+    <link href="static/css/main.css" rel="stylesheet">
+
 </head>
-<body>
-    <!-- 頁頭區 -->
-    <header>
-        <h1>張育綸 的個人部落格</h1>
-        <nav>
-            <a href="#section1">關於我</a>
-            <a href="#section2">工作經歷</a>
-            <a href="#section3">工作技能</a>
-            <a href="#section4">音樂作品</a>
-            <a href="#section5">視訊作品</a>
-            <a href="#section6">圖片作品</a>
-            <a href="#section7">更多資訊</a>
-        </nav>
-    </header>
-    
-    <!-- 主內容區 -->
-    <main>
-        <!-- 側邊欄補充資訊 -->
-        <aside style="width:30%; float:right;">
-            <blockquote>
-                <h3>冷知識</h3>
-                <p>我呀我是劍骨頭，渾身鋼鐵不長肉。
-                 <p></p>
-沒事造了好多劍，不知死活真沒救。 <p></p>
-皮糙骨厚不怕疼，一看手裡啥沒有。 <p></p>
-願望達成的時候，無限劍製出來嘍！   <p></p>
-</p>
-            </blockquote>
-        </aside>
 
-        <!-- 個人介紹 -->
-        <article id="section1">
+<body id="page-top">
+
+    <!-- Navigation -->
+    <nav class="header navbar navbar-expand-lg navbar-light fixed-top shadow-sm"
+        id="mainNav">
+
+        <div class="container px-5">
+
+            <a class="navbar-brand fw-bold" href="#page-top">
+                Academic Webpage
+            </a>
+
+            <div class="navbar-collapse">
+                <ul class="navbar-nav ms-auto me-4 my-3 my-lg-0">
+
+                    <li class="nav-item">
+                        <a class="nav-link me-lg-3" href="#home">
+                            HOME
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link me-lg-3" href="#awards">
+                            AWARDS
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link me-lg-3" href="#experience">
+                            EXPERIENCE
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link me-lg-3" href="#publications">
+                            PUBLICATIONS
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+
+    <!-- Top Section -->
+    <section class="top-section"
+        style="background-image: url('static/assets/img/background.jpeg');">
+
+        <div class="top-section-content">
+            <div class="container px-5">
+
+                <h2 class="text-white display-3 lh-1 font-alt">
+                    Welcome to My Homepage
+                </h2>
+
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- Photo -->
+    <div class="container px-5">
+
+        <div id="avatar">
+            <img class="shadow"
+                src="static/assets/img/photo.jpg"
+                alt="Profile Photo">
+        </div>
+
+    </div>
+
+
+    <!-- Home -->
+    <section class="bg-gradient-primary-to-secondary-light mt5 md5"
+        id="home">
+
+        <div class="container px-5">
+
             <header>
-                <h2>關於我</h2>
-                <p>我的名字叫吉良吉影，33歲。
-
-住在杜王町東北部的別墅區一帶...未婚...
-
-我在龜友百貨工作。每天都要加班到晚上八點才能回家。
-
-我不抽菸，酒僅止於淺嚐。晚上11點睡，每天都要睡足八小時...
-
-睡前我一定會喝一杯溫牛奶，然後做20分鐘暖身操。上了床馬上熟睡...
-
-一覺到天亮，絕不把疲勞跟壓力留到第二天，醫生都說我很正常。
-
-......
-
-我只是要說明，我這個人別無奢求。只希望能夠心情平靜地活下去。
-
-「勝負」、「輸贏」是我最不喜歡跟人計較的，因為那會讓自己弄來麻煩跟敵人。
-
-我就是這麼知足的人，這也是我的人生觀。 但如果真的要動手的話，我也是不會輸給任何人的。</p>
+                <h2>About Me</h2>
             </header>
-            <section>
-                <table cellspacing="20">
-                    <tr>
-                        <td><img src="assets/images/uuz.jpg" alt="張育綸照片" width="100"></td>
-                        <td><h1>張育綸</h1><p>
-                            <em><strong>坦格利安家族的風暴降生丹妮莉絲、不焚者、彌林女王、安達爾人、洛伊拿人和先民的女王、七國君王、疆域守護者、大草原海的卡麗熙、打碎鐐銬者以及龍之母</td>
-                    </tr>
-                </table>
-            </section>
-            <section>
-                <p>你有聽過俠客行的故事嗎？
 
-那是在元和二年
-</p><p>
-有一名流浪賭徒 來到當地富農花山家請求留宿一夜
-</p><p>
-旅途勞頓的他受到了無微不至的款待
-</p><p>
-當天深夜 由十餘名成員組成的強盜團夥 闖入花山家
-</p><p>
-哭嚎震天 一家五口慘遭殺害 在這場空前的悲劇之中 只有一人倖存 花山家的獨生子彌吉 竟然毫髮無傷地活了下來
-</p><p>
-其原因是----
-面對當天深夜的飛來橫禍 那名流浪賭徒自知不敵賊人 便背起彌吉 將此幼子藏於寺廟的大鐘之下 隨後孤身面對成群的狂妄盜賊
-</p><p>
+            <div class="main-body">
 
-保持著雙手扛鐘的身姿 承受一刀又一刀 刀傷與槍傷絕不下十處 直到斷氣 仍然已身為盾屹立不搖 連殘忍的盜賊都不禁留下讚許之言就此離去
-</p><p>
-多年以後 長大成人的彌吉 透過坊間傳聞瞭解了那段兒時往事 於是便毅然投身於賭博行業 並將那份流浪賭徒的威容鐫刻在自己的身體上
-</p><p></p>
-從此以後這副紋身便在花山家世代傳承 刻在每一任當家的背上 不知從何時起開始 更被冠以「俠客行」之名 直至今日
-</p><p>
-不過----某人卻對這幅作品有所不滿 此人正是剛剛接任第十六代當家的花山薰 未被切割至四分五裂的俠客行 根本稱不上俠客行！
-</p><p>
-花山薰孤身一人闖入敵對組織「富澤會」的大樓 僅用不到十分鐘便將此組織擊潰 雖然身受重傷 但留下這些刀傷正是他的目的
-</p><p>
-花山薰 十四歲零兩個月 全身傷痕仍屹立不搖 在此刻完成了真正的俠客行</p>
-                
-            </section>
-        </article>
+                <h3>Introduction</h3>
 
-        <!-- 工作經歷介紹 -->
-        <article id="section2">
+                <p>
+                    Write your introduction here.
+                </p>
+
+                <h3>Education</h3>
+
+                <ul>
+                    <li>University / Department</li>
+                    <li>Previous School</li>
+                </ul>
+
+                <h3>Research Interests</h3>
+
+                <p>
+                    Write your research interests here.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Awards -->
+    <section class="bg-gradient-primary-to-secondary-light mt5 md5"
+        id="awards">
+
+        <div class="container px-5">
+
             <header>
-                <h2>工作經歷</h2>
+                <h2>
+                    <i class="bi bi-award-fill"></i>
+                    AWARDS
+                </h2>
             </header>
-            <section>
-                <table>
-                    <thead>
-                        <tr>
-                            <th>Dates</th>
-                            <th>Work</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>2018-2024</td>
-                            <td>國立台北教育大學資訊科學系</td>
-                        </tr>
-                        <tr>
-                            <td>2018-2024</td>
-                            <td>XX科技公司執行長</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </section>
-        </article>
 
-        <!-- 技能介紹 -->
-        <article id="section3">
+            <div class="main-body">
+
+                <ul>
+                    <li>
+                        <strong>2025</strong> -
+                        Award Name
+                    </li>
+
+                    <li>
+                        <strong>2024</strong> -
+                        Award Name
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Experience -->
+    <section class="bg-gradient-primary-to-secondary-dark mt5 md5"
+        id="experience">
+
+        <div class="container px-5">
+
             <header>
-                <h2>工作技能</h2>
+                <h2>
+                    <i class="bi bi-briefcase-fill"></i>
+                    EXPERIENCE
+                </h2>
             </header>
-            <section>
-                <table>
-                    <tr>
-                        <td>Java</td>
-                        <td>⭐⭐⭐⭐⭐⭐⭐⭐⭐</td>
-                    </tr>
-                    <tr>
-                        <td>C++</td>
-                        <td>⭐⭐⭐⭐⭐⭐⭐⭐⭐</td>
-                    </tr>
-                    <tr>
-                        <td>Python</td>
-                        <td>⭐⭐⭐⭐⭐⭐⭐⭐⭐</td>
-                    </tr>
-                </table>
-            </section>
-        </article>
 
-        <!-- 音樂作品介紹 -->
-        <article id="section4">
-            <h2>音訊介紹</h2>
-            <audio controls>
-                <!-- 改為你的作品 -->
-                <source src="assets/audio/Whispers in the Trees 1.mp3" type="audio/mpeg">
-            </audio>
-        </article>
+            <div class="main-body">
 
-        <!-- 視訊作品介紹 -->
-        <article id="section5">
-            <h2>視訊介紹</h2>
-            <video controls width="300">
-                <!-- 改為你的作品 -->
-                <source src="assets/video/bad_apple.mp4" type="video/mp4">                
-            </video>
-            &nbsp;&nbsp;<!-- 添加間隔 -->
-            <video controls width="300">
-                <!-- 改為你的作品 -->
-                <source src="assets/video/多媒體期中字幕2.mp4" type="video/mp4">
-            </video>
-        </article>
+                <h3>Experience Title</h3>
 
-        <!-- 圖片作品集介紹與描述 -->
-        <article id="section6">
-            <h2>旅行照片集</h2>
-            <figure style="display:inline-block;">
-                <!-- 改為你的作品 -->
-                <img src="assets/images/mountain.jpg" alt="山間風景" width="450">
-                <figcaption>壯麗的山景</figcaption>
-            </figure>
-            <figure style="display:inline-block;">
-                <!-- 改為你的作品 -->
-                <img src="assets/images/village.jpg" alt="小鎮景色" width="450">
-                <figcaption>寧靜的小鎮</figcaption>
-            </figure>
-        </article>
+                <p>
+                    <strong>2025 - Present</strong>
+                </p>
 
-        <!-- 嵌入PDF文件 -->
-        <article id="section7">
-            <h2>更多資訊</h2>
-            <!-- 改為你的作品 -->
-            <embed src="assets/pdf/llm models.pdf" width="500" height="600">
-        </article>
+                <p>
+                    Describe your experience here.
+                </p>
 
-        <!-- 互動元素 -->
-        <details>
-            <summary>點擊查看學習提示</summary>
-            <p>建議攜帶筆記本與筆，方便隨時記錄課堂中的關鍵知識點與靈感。</p>
-        </details>
+            </div>
 
-        <!-- 加入地圖 -->
-        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3615.2784024338266!2d121.54206247541927!3d25.02462437782254!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3442a908a8232611%3A0xeebfb2d71a5025c7!2z5ZyL56uL6Ie65YyX5pWZ6IKy5aSn5a24!5e0!3m2!1szh-TW!2stw!4v1731827435609!5m2!1szh-TW!2stw" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>        
-    </main>
-    
-    <!-- 頁尾區 -->
-    <footer>
-        <p>聯絡我們：contact@personalblog.com</p>
-        <time datetime="2024-11-17">最後更新日期：2024年11月17日</time>
+        </div>
+
+    </section>
+
+
+    <!-- Publications -->
+    <section class="bg-gradient-primary-to-secondary-gray mt5 md5"
+        id="publications">
+
+        <div class="container px-5">
+
+            <header>
+                <h2>
+                    <i class="bi bi-file-text-fill"></i>
+                    PUBLICATIONS
+                </h2>
+            </header>
+
+            <div class="main-body">
+
+                <ol>
+
+                    <li>
+                        <strong>Publication Title</strong>
+                        <p>
+                            Author Name, Publication Information.
+                        </p>
+                    </li>
+
+                </ol>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="bg-bottom text-center py-5">
+
+        <div class="container px-5">
+
+            <div class="text-white-50 small">
+
+                <div class="mb-2">
+                    Copyright © 2026 Your Name
+                </div>
+
+                <a href="https://github.com/yourname">
+                    Github
+                </a>
+
+                <span class="mx-1">&middot;</span>
+
+                <a href="LICENSE">
+                    License
+                </a>
+
+            </div>
+
+        </div>
+
     </footer>
+
 </body>
+
 </html>
