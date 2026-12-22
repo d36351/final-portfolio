@@ -1,282 +1,327 @@
-
 <!DOCTYPE html>
 <html lang="zh-Hant">
-
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="張育綸的個人作品集，展示學習經歷、程式設計與多媒體創作。">
+  <meta name="author" content="張育綸">
+  <meta name="theme-color" content="#17243a">
+  <title>張育綸43｜個人作品集</title>
 
-    <meta name="description" content="Academic Webpage">
-    <meta name="author" content="Your Name">
+  <link rel="icon" type="image/x-icon" href="static/assets/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,600;1,600&family=Mulish:wght@300;400;500;600;700&family=Kanit:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
 
-    <title>張育綸的個人網頁</title>
-
-    <!-- Icon -->
-    <link rel="icon" type="image/x-icon"
-        href="static/assets/favicon.ico">
-
-    <!-- Bootstrap Icons -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css"
-        rel="stylesheet">
-
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.gstatic.com">
-
-    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,600;1,600&display=swap"
-        rel="stylesheet">
-
-    <link href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,300;0,500;0,600;0,700;1,300;1,500;1,600;1,700&display=swap"
-        rel="stylesheet">
-
-    <link href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,400;1,400&display=swap"
-        rel="stylesheet">
-
-    <!-- CSS -->
-    <link href="static/css/styles.css" rel="stylesheet">
-    <link href="static/css/main.css" rel="stylesheet">
-
+  <!-- 保留原本的樣式檔，最後載入本頁補充樣式 -->
+  <link href="css/styles.css" rel="stylesheet">
+  <link href="css/main.css" rel="stylesheet">
+  <link href="css/portfolio.css" rel="stylesheet">
 </head>
 
 <body id="page-top">
-
-    <!-- Navigation -->
-    <nav class="header navbar navbar-expand-lg navbar-light fixed-top shadow-sm"
-        id="mainNav">
-
-        <div class="container px-5">
-
-            <a class="navbar-brand fw-bold" href="#page-top">
-                張育綸的個人網頁
-            </a>
-
-            <div class="navbar-collapse">
-                <ul class="navbar-nav ms-auto me-4 my-3 my-lg-0">
-
-                    <li class="nav-item">
-                        <a class="nav-link me-lg-3" href="#home">
-                            HOME
-                        </a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link me-lg-3" href="#awards">
-                            AWARDS
-                        </a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link me-lg-3" href="#experience">
-                            EXPERIENCE
-                        </a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link me-lg-3" href="#publications">
-                            PUBLICATIONS
-                        </a>
-                    </li>
-
-                </ul>
-            </div>
-
-        </div>
-    </nav>
-
-
-    <!-- Top Section -->
-    <section class="top-section"
-        style="background-image: url('static/assets/img/background.jpeg');">
-
-        <div class="top-section-content">
-            <div class="container px-5">
-
-                <h2 class="text-white display-3 lh-1 font-alt">
-                    Welcome to My Homepage
-                </h2>
-
-            </div>
-        </div>
-
-    </section>
-
-
-    <!-- Photo -->
-    <div class="container px-5">
-
-        <div id="avatar">
-            <img class="shadow"
-                src="static/assets/img/photo.jpg"
-                alt="Profile Photo">
-        </div>
-
+  <nav class="navbar navbar-expand-lg navbar-light fixed-top shadow-sm portfolio-nav" id="mainNav" aria-label="主要導覽">
+    <div class="container px-4 px-lg-5">
+      <a class="navbar-brand fw-bold" href="#page-top">張育綸的個人網頁</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+        data-bs-target="#navbarContent" aria-controls="navbarContent"
+        aria-expanded="false" aria-label="切換導覽選單">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav ms-auto my-2 my-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#home">基本資料</a></li>
+          <li class="nav-item"><a class="nav-link" href="#awards">個人學經歷</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">個人作品集</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">技能展示</a></li>
+          <li class="nav-item"><a class="nav-link" href="#reflection">學習心得</a></li>
+        </ul>
+      </div>
     </div>
+  </nav>
 
+  <header class="portfolio-hero" style="background-image: linear-gradient(90deg, rgba(13,25,44,.78), rgba(13,25,44,.28)), url('assets/img/background.jpeg');">
+    <div class="container px-4 px-lg-5">
+      <p class="hero-kicker">WELCOME TO MY PORTFOLIO</p>
+      <h1>Welcome to<br>My Homepage</h1>
+      <p class="hero-subtitle">Programming · Game Development · Creative Works</p>
+      <a class="btn btn-light rounded-pill px-4 mt-3" href="#experience">探索我的作品 <i class="bi bi-arrow-down-right ms-1"></i></a>
+    </div>
+  </header>
 
-    <!-- Home -->
-    <section class="bg-gradient-primary-to-secondary-light mt5 md5"
-        id="home">
+  <main>
+    <section class="profile-strip" aria-label="個人照片">
+      <div class="container px-4 px-lg-5">
+        <img id="avatar" src="assets/img/uuz.jpg" alt="張育綸個人照片" loading="lazy">
+      </div>
+    </section>
 
-        <div class="container px-5">
+    <section class="portfolio-section" id="home">
+      <div class="container px-4 px-lg-5">
+        <header class="section-heading">
+          <span>01 / ABOUT ME</span>
+          <h2><i class="bi bi-person-circle me-2"></i>關於我</h2>
+        </header>
+        <div class="section-content">
+          <h3>個人簡介</h3>
+          <p>我是一個習慣先觀察、再思考的人。比起立即表達，我更喜歡花時間理解問題，找出其中的規律與原因。對程式設計、遊戲開發和電腦圖學抱有興趣，也喜歡將不同領域的想法結合，嘗試做出新的作品。</p>
 
-            <header>
-                <h2>About Me</h2>
-            </header>
-
-            <div class="main-body">
-
-                <h3>Introduction</h3>
-
-                <p>
-                    Write your introduction here.
-                </p>
-
-                <h3>Education</h3>
-
-                <ul>
-                    <li>University / Department</li>
-                    <li>Previous School</li>
+          <div class="row g-4 mt-1">
+            <div class="col-md-6">
+              <article class="info-card h-100">
+                <h3><i class="bi bi-heart-fill text-danger me-2"></i>興趣</h3>
+                <ul class="mb-0">
+                  <li>程式設計與軟體開發</li>
+                  <li>遊戲設計與電腦圖學</li>
+                  <li>探索新技術與數位創作</li>
+                  <li>觀察、分析與解決問題</li>
                 </ul>
-
-                <h3>Research Interests</h3>
-
-                <p>
-                    Write your research interests here.
-                </p>
-
+              </article>
             </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- Awards -->
-    <section class="bg-gradient-primary-to-secondary-light mt5 md5"
-        id="awards">
-
-        <div class="container px-5">
-
-            <header>
-                <h2>
-                    <i class="bi bi-award-fill"></i>
-                    AWARDS
-                </h2>
-            </header>
-
-            <div class="main-body">
-
-                <ul>
-                    <li>
-                        <strong>2025</strong> -
-                        Award Name
-                    </li>
-
-                    <li>
-                        <strong>2024</strong> -
-                        Award Name
-                    </li>
-
+            <div class="col-md-6">
+              <article class="info-card h-100">
+                <h3><i class="bi bi-lightbulb-fill text-warning me-2"></i>專長與能力</h3>
+                <ul class="mb-0">
+                  <li>Java 程式設計與物件導向概念</li>
+                  <li>基礎 C / C++ 程式設計</li>
+                  <li>問題分析、邏輯思考與除錯</li>
+                  <li>使用 Git、GitHub 管理程式專案</li>
                 </ul>
-
+              </article>
             </div>
+          </div>
 
+          <h3 class="mt-4">未來發展方向</h3>
+          <p>未來希望持續深入學習程式設計與電腦圖學，並將所學應用在遊戲開發及互動式軟體的製作上。透過實際專案累積經驗，逐步提升技術能力，也培養獨立規劃、實作與完成作品的能力。</p>
         </div>
-
+      </div>
     </section>
 
+    <section class="portfolio-section section-tint" id="awards">
+      <div class="container px-4 px-lg-5">
+        <header class="section-heading">
+          <span>02 / BACKGROUND</span>
+          <h2><i class="bi bi-award-fill me-2"></i>學經歷與成果</h2>
+        </header>
+        <div class="section-content">
+          <h3>教育背景</h3>
+          <div class="row g-3">
+            
+            <div class="col-md-4"><article class="info-card h-100"><span class="card-eyebrow">SENIOR HIGH SCHOOL</span><h4>國立台北教育大學</h4></article></div>
+          </div>
 
-    <!-- Experience -->
-    <section class="bg-gradient-primary-to-secondary-dark mt5 md5"
-        id="experience">
+          <h3 class="mt-5">競賽與學習成果</h3>
+          <div class="row g-3">
+            <div class="col-md-6"><article class="info-card h-100"><h4><i class="bi bi-trophy-fill text-warning me-2"></i>諾貝爾獎</h4><p class="mb-0">物理學獎</p></article></div>
+            <div class="col-md-6"><article class="info-card h-100"><h4><i class="bi bi-award-fill text-warning me-2"></i>奧斯卡金像獎</h4><p class="mb-0">最佳男主角</p></article></div>
+            <div class="col-md-6"><article class="info-card h-100"><h4><i class="bi bi-code-slash text-primary me-2"></i>金馬獎</h4><p class="mb-0">最佳導演獎</p></article></div>
+            <div class="col-md-6"><article class="info-card h-100"><h4><i class="bi bi-calculator text-primary me-2"></i>金曲獎</h4><p class="mb-0">入圍最佳作詞作曲獎</p></article></div>
+          </div>
 
-        <div class="container px-5">
-
-            <header>
-                <h2>
-                    <i class="bi bi-briefcase-fill"></i>
-                    EXPERIENCE
-                </h2>
-            </header>
-
-            <div class="main-body">
-
-                <h3>Experience Title</h3>
-
-                <p>
-                    <strong>2025 - Present</strong>
-                </p>
-
-                <p>
-                    Describe your experience here.
-                </p>
-
-            </div>
-
+          
         </div>
-
+      </div>
     </section>
 
+    <section class="portfolio-section" id="experience">
+      <div class="container px-4 px-lg-5">
+        <header class="section-heading">
+          <span>03 / SELECTED WORKS</span>
+          <h2><i class="bi bi-briefcase-fill me-2"></i>作品與展示</h2>
+          <p>整理課堂創作、AI 多媒體實驗與程式專案，記錄從構想到實作的過程。</p>
+        </header>
 
-    <!-- Publications -->
-    <section class="bg-gradient-primary-to-secondary-gray mt5 md5"
-        id="publications">
+        <div class="row g-4">
+          <div class="col-md-6 col-xl-4">
+            <article class="work-card h-100">
+              <a class="work-image-link" href="assets/img/螢幕擷取畫面 2026-12-22 133030.png" target="_blank" rel="noopener">
+                <img class="work-image" src="assets/img/螢幕擷取畫面 2026-12-22 133030.png" alt="我的礁島想像作品圖" loading="lazy">
+              </a>
+              <div class="work-info">
+                <span class="work-meta">AI IMAGE GENERATION</span>
+                <h3>我的礁島想像</h3>
+                <p>透過生成式 AI 將想像中的島嶼景觀轉化為圖像，探索文字描述與視覺結果之間的關係。</p>
+                <button class="btn btn-outline-primary btn-sm work-detail-btn" data-bs-toggle="modal" data-bs-target="#worksModal" data-work-title="我的礁島想像" data-work-tool="Gemini Nano Banana" data-work-desc="以文字描述構思島嶼的地形、環境與氛圍，再透過生成式 AI 產生圖像。這次創作讓我練習將抽象想像轉換成具體提示詞，並觀察描述細節如何影響生成結果。" data-work-image="assets/img/螢幕擷取畫面 2026-12-22 133030.png">查看作品介紹</button>
+              </div>
+            </article>
+          </div>
 
-        <div class="container px-5">
+          <div class="col-md-6 col-xl-4">
+            <article class="work-card h-100">
+              <a class="work-image-link" href="assets/img/螢幕擷取畫面 2026-12-22 133316.png" target="_blank" rel="noopener">
+                <img class="work-image" src="assets/img/螢幕擷取畫面 2026-12-22 133316.png" alt="AI 商品與廣告設計作品圖" loading="lazy">
+              </a>
+              <div class="work-info">
+                <span class="work-meta">AI ADVERTISING</span>
+                <h3>AI 商品與廣告設計</h3>
+                <p>結合商品視覺與廣告文字，練習以圖像和文案傳達產品特色。</p>
+                <button class="btn btn-outline-primary btn-sm work-detail-btn" data-bs-toggle="modal" data-bs-target="#worksModal" data-work-title="AI 商品與廣告設計" data-work-tool="生成式 AI、AI 文案工具" data-work-desc="從商品定位與特色出發，嘗試產生適合的視覺呈現及廣告文案。過程中需要思考目標對象、訊息重點與文字語氣，並比較不同生成結果，挑選較符合主題的版本。" data-work-image="assets/img/螢幕擷取畫面 2026-12-22 133316.png">查看作品介紹</button>
+              </div>
+            </article>
+          </div>
 
-            <header>
-                <h2>
-                    <i class="bi bi-file-text-fill"></i>
-                    PUBLICATIONS
-                </h2>
-            </header>
+          <div class="col-md-6 col-xl-4">
+            <article class="work-card h-100">
+              <div class="work-cover cover-lyria"><span class="cover-symbol">♫</span><small>GOOGLE LYRIA · AUDIO</small></div>
+              <div class="work-info">
+                <span class="work-meta">AI MUSIC</span>
+                <h3>AI 音樂創作：Lyria</h3>
+                <p>嘗試以音樂概念引導生成，探索不同聲音氛圍與旋律表現。</p>
+                <audio class="work-audio" controls preload="none" aria-label="播放 Lyria 音樂作品"><source src="assets/media/lyria.mp3" type="audio/mpeg">瀏覽器不支援音訊播放。</audio>
+                <button class="btn btn-outline-primary btn-sm work-detail-btn mt-3" data-bs-toggle="modal" data-bs-target="#worksModal" data-work-title="AI 音樂創作：Lyria" data-work-tool="Google Lyria" data-work-desc="使用 Google Lyria 嘗試生成音樂，從文字概念與風格方向出發，觀察 AI 如何將描述轉化為聲音。透過聆聽生成結果，思考音樂氛圍、節奏與主題之間的關係。">查看作品介紹</button>
+              </div>
+            </article>
+          </div>
 
-            <div class="main-body">
+          <div class="col-md-6 col-xl-4">
+            <article class="work-card h-100">
+              <div class="work-cover cover-suno"><span class="cover-symbol">♪</span><small>SUNO AI · AUDIO</small></div>
+              <div class="work-info">
+                <span class="work-meta">AI MUSIC</span>
+                <h3>AI 音樂創作：Suno</h3>
+                <p>運用文字描述設定歌曲方向，體驗生成式音樂的創作流程。</p>
+                <audio class="work-audio" controls preload="none" aria-label="播放 Suno 音樂作品"><source src="assets/media/suno.mp3" type="audio/mpeg">瀏覽器不支援音訊播放。</audio>
+                <button class="btn btn-outline-primary btn-sm work-detail-btn mt-3" data-bs-toggle="modal" data-bs-target="#worksModal" data-work-title="AI 音樂創作：Suno" data-work-tool="Suno AI" data-work-desc="透過文字提示設定歌曲主題、情緒與音樂風格，再由 Suno 生成歌曲。這項作品讓我體驗 AI 音樂工具的操作方式，也理解提示內容會影響作品呈現。">查看作品介紹</button>
+              </div>
+            </article>
+          </div>
 
-                <ol>
+          <div class="col-md-6 col-xl-4">
+            <article class="work-card h-100">
+              <div class="work-cover cover-midterm"><span class="cover-symbol"><i class="bi bi-camera-reels"></i></span><small>MIDTERM PROJECT · VIDEO</small></div>
+              <div class="work-info">
+                <span class="work-meta">MIDTERM PROJECT</span>
+                <h3>期中專案：影集場景翻拍</h3>
+                <p>以影集場景為參考進行翻拍，透過影像呈現場景、角色與拍攝成果。</p>
+                <video class="work-video" controls preload="metadata" aria-label="期中專案影片"><source src="assets/media/midterm.mp4" type="video/mp4">瀏覽器不支援影片播放。</video>
+                <button class="btn btn-outline-primary btn-sm work-detail-btn mt-3" data-bs-toggle="modal" data-bs-target="#worksModal" data-work-title="期中專案：影集場景翻拍" data-work-tool="影像拍攝與剪輯工具" data-work-desc="以影集場景作為參考，規劃畫面並完成翻拍。從場景安排、鏡頭呈現到後續剪輯，練習將參考素材轉化成自己的影像作品。">查看作品介紹</button>
+              </div>
+            </article>
+          </div>
 
-                    <li>
-                        <strong>Publication Title</strong>
-                        <p>
-                            Author Name, Publication Information.
-                        </p>
-                    </li>
-
-                </ol>
-
-            </div>
-
+          <div class="col-md-6 col-xl-4">
+            <article class="work-card h-100">
+              <div class="work-cover cover-code"><span class="cover-symbol"><i class="bi bi-controller"></i></span><small>JAVA · GAME DEVELOPMENT</small></div>
+              <div class="work-info">
+                <span class="work-meta">PROGRAMMING PROJECT</span>
+                <h3>Java 2D 彈幕射擊遊戲</h3>
+                <p>使用 Java Swing 製作 2D 遊戲，實作角色移動、子彈管理、敵人生成與碰撞判定。</p>
+                <button class="btn btn-outline-primary btn-sm work-detail-btn" data-bs-toggle="modal" data-bs-target="#worksModal" data-work-title="Java 2D 彈幕射擊遊戲" data-work-tool="Java、Java Swing、Maven、Git" data-work-desc="以 Java Swing 建立遊戲視窗與繪圖畫面，逐步實作玩家操作、子彈與敵人管理、遊戲更新及碰撞判定。開發過程也練習物件導向設計、除錯與專案版本管理。" >查看作品介紹</button>
+              </div>
+            </article>
+          </div>
         </div>
-
+      </div>
     </section>
 
-
-    <!-- Footer -->
-    <footer class="bg-bottom text-center py-5">
-
-        <div class="container px-5">
-
-            <div class="text-white-50 small">
-
-                <div class="mb-2">
-                    Copyright © 2026 Your Name
-                </div>
-
-                <a href="https://github.com/yourname">
-                    Github
-                </a>
-
-                <span class="mx-1">&middot;</span>
-
-                <a href="LICENSE">
-                    License
-                </a>
-
-            </div>
-
+    <section class="portfolio-section section-tint" id="skills">
+      <div class="container px-4 px-lg-5">
+        <header class="section-heading">
+          <span>04 / SKILLS</span>
+          <h2><i class="bi bi-tools me-2"></i>技能展示</h2>
+          <p>目前接觸與練習中的技術及工具。</p>
+        </header>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4"><article class="skill-card h-100"><i class="bi bi-code-slash"></i><h3>程式設計</h3><p>Java、C、C++、物件導向程式設計。</p></article></div>
+          <div class="col-md-6 col-lg-4"><article class="skill-card h-100"><i class="bi bi-window"></i><h3>網頁開發</h3><p>HTML、CSS、Bootstrap 5、響應式網頁設計。</p></article></div>
+          <div class="col-md-6 col-lg-4"><article class="skill-card h-100"><i class="bi bi-controller"></i><h3>遊戲開發</h3><p>Java Swing、遊戲邏輯、角色控制與碰撞判定。</p></article></div>
+          <div class="col-md-6 col-lg-4"><article class="skill-card h-100"><i class="bi bi-git"></i><h3>開發工具</h3><p>Git、GitHub、Maven、VS Code。</p></article></div>
+          <div class="col-md-6 col-lg-4"><article class="skill-card h-100"><i class="bi bi-stars"></i><h3>生成式 AI</h3><p>AI 圖像生成、AI 音樂生成與文案創作。</p></article></div>
+          <div class="col-md-6 col-lg-4"><article class="skill-card h-100"><i class="bi bi-lightbulb"></i><h3>問題分析</h3><p>邏輯思考、資料整理、問題拆解與程式除錯。</p></article></div>
         </div>
+      </div>
+    </section>
 
-    </footer>
+    <section class="portfolio-section" id="reflection">
+      <div class="container px-4 px-lg-5">
+        <header class="section-heading">
+          <span>05 / REFLECTION</span>
+          <h2><i class="bi bi-journal-text me-2"></i>學習心得</h2>
+        </header>
+        <div class="reflection-content">
+          <p>這次製作個人作品集網站，讓我有機會重新整理自己的學習經歷，也把課堂中接觸到的工具實際運用在作品呈現上。從一開始規劃網站架構、安排內容，到撰寫 HTML 與 CSS，我逐漸理解網頁不只是把文字和圖片放在一起，還需要考慮資訊層次、版面配置與使用者操作的便利性。</p>
+          <p>在製作過程中，我也練習使用 Bootstrap 的排版系統與元件，並透過 CSS 調整顏色、間距和卡片樣式，讓網站在不同尺寸的螢幕上都能閱讀。整理 AI 圖像、音樂及程式專案時，我發現每件作品背後都有不同的嘗試與修正。尤其是程式專案，從功能規劃到除錯，需要耐心拆解問題並逐步驗證。</p>
+          <p>這次的成果讓我更清楚自己對程式設計、遊戲開發與數位創作的興趣。未來我希望持續累積實作經驗，學習更多技術，並將不同領域的想法整合成完整且有特色的作品。</p>
+        </div>
+      </div>
+    </section>
+  </main>
 
+  <!-- 共用作品介紹 Modal -->
+  <div class="modal fade" id="worksModal" tabindex="-1" aria-labelledby="worksModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content portfolio-modal">
+        <div class="modal-header">
+          <div><p class="modal-eyebrow mb-1">PROJECT DETAILS</p><h2 class="modal-title fs-4" id="worksModalTitle">作品介紹</h2></div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="關閉"></button>
+        </div>
+        <div class="modal-body">
+          <img id="worksModalImage" class="modal-work-image" alt="" hidden>
+          <p class="modal-tool" id="worksModalTool"></p>
+          <p id="worksModalDescription"></p>
+        </div>
+        <div class="modal-footer"><button type="button" class="btn btn-secondary" data-bs-dismiss="modal">關閉</button></div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="portfolio-footer text-center py-4">
+    <div class="container px-4 px-lg-5">
+      <p class="mb-2">Copyright © 2026 張育綸</p>
+      <a href="https://github.com/d36351" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <span class="mx-2">·</span>
+      <a href="LICENSE">License</a>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="回到頁面頂端">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Modal 內容由各作品按鈕的 data-* 屬性提供
+    document.querySelectorAll(".work-detail-btn").forEach((button) => {
+      button.addEventListener("click", () => {
+        document.getElementById("worksModalTitle").textContent = button.dataset.workTitle || "作品介紹";
+        document.getElementById("worksModalTool").textContent =
+          "使用工具｜" + (button.dataset.workTool || "未填寫");
+        document.getElementById("worksModalDescription").textContent =
+          button.dataset.workDesc || "";
+
+        const image = document.getElementById("worksModalImage");
+        if (button.dataset.workImage) {
+          image.src = button.dataset.workImage;
+          image.alt = button.dataset.workTitle || "作品圖片";
+          image.hidden = false;
+        } else {
+          image.hidden = true;
+          image.removeAttribute("src");
+          image.alt = "";
+        }
+      });
+    });
+
+    // 手機版點選導覽連結後自動收合選單
+    document.querySelectorAll("#navbarContent .nav-link").forEach((link) => {
+      link.addEventListener("click", () => {
+        const menu = document.getElementById("navbarContent");
+        if (menu.classList.contains("show")) {
+          bootstrap.Collapse.getOrCreateInstance(menu).hide();
+        }
+      });
+    });
+
+    // 回到頁面頂端
+    const backToTop = document.getElementById("backToTop");
+    window.addEventListener("scroll", () => {
+      backToTop.classList.toggle("is-visible", window.scrollY > 450);
+    });
+    backToTop.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>
 </body>
-
 </html>
